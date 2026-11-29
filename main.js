@@ -212,7 +212,7 @@ document.addEventListener("DOMContentLoaded", () => {
     {
         day: 22,
         type: "curiosity",
-        image: "assets/22-vestiti.png", // cera questo file ma non esiste ti ho messo il 22 che c'e' nei file "22-contemporanea.png", 
+        image: "assets/22-contemporanea.png", 
         text: "…e infine è il momento della danza CONTEMPORANEA….CURIOSITAAAAAA'!",
         link: "",
         download: "pdf/22-curiosita CONTEMPORANEA.pdf",
